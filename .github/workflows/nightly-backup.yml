@@ -1,8 +1,6 @@
 name: Nightly Supabase Backup
 
 on:
-  schedule:
-    - cron: '30 18 * * *' # 00:00 IST daily
   workflow_dispatch:
 
 jobs:
